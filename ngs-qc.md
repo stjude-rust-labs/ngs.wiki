@@ -10,7 +10,7 @@ The following quality check facets are currently supported.
 
 | Facet | Computational Load | Link |
 |-------|--------------------|------|
-| General Metrics | Light | [Link](https://github.com/stjude-rust-labs/ngs/wiki/General-metrics) |
+| General Metrics | Light | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/General-metrics) |
 | Template Length Metrics | Light | |
 | GC Content Metrics | Light | |
 | Genomic Features Metrics | Moderate | |
