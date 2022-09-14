@@ -1,11 +1,13 @@
 The **General Metrics** facet reports general statistics about the records contained within the file. The report is delivered at `<output_prefix>.summary.json` as a JSON file with the following top-level keys.
 
+## Outputs
+
 | Key | Description |
 |-----|-------------|
 | `record_metrics` | Metrics regarding record counts, including total number of records, unmapped records, duplicate records, and the designation of records (primary, secondary, supplementary). |
 | `summary` | Contains summary metrics for this facet, including duplication record percentage and unmapped record percentage. |
 
-## Record metrics
+### Record metrics
 
 Record metrics comprise multiple general counting metrics regarding records. Many of these counts are simply cycling through the reads and counting up reads with particular flags. The current set of record metrics collected include:
 
@@ -14,7 +16,7 @@ Record metrics comprise multiple general counting metrics regarding records. Man
 * **Duplicate.** The total number of _duplicate_ records within the file.
 * **Designation.** The total number of _primary_, _secondary_, and _supplementary_ records in the file respectively.
 
-## Summary
+### Summary
 
 Summary metrics are generally percentages that are of interest to users. The current set of summary metrics collected include:
 
