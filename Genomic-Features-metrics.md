@@ -4,6 +4,8 @@ The **Genomics Features metrics** facet reports statistics regarding genomic fea
 
 First, a interval lookup data structure is built using [`rust_lapper`](https://docs.rs/rust-lapper/latest/rust_lapper/) to store all of the genomic features from the GFF. Next, each record is processed as follows:
 
+## Overview
+
 * If the record is unmapped, the record is ignored.
 * The cigar string is used to calculate the length of the record. 
 * The start and end genomic coordinates of the record are then used to find all features which intersect with the record.
@@ -12,6 +14,8 @@ First, a interval lookup data structure is built using [`rust_lapper`](https://d
     * If the record falls within a gene and within an exon, it's classified as _exonic_.
     * If the record falls within a gene but outside an exon, it's classified as _intronic_.
     * If the record falls outside a gene, it's classified as _intergenic_. 
+
+## Outputs
 
 The report is delivered at `<output_prefix>.features.json` as a JSON file with the following top-level keys.
 
@@ -22,11 +26,11 @@ The report is delivered at `<output_prefix>.features.json` as a JSON file with t
 | `records` | Contains statistics regarding how many records were processed, how many records were ignored, and for what reasons. |
 | `summary` | Contains summary statistics regarding this QC facet, most notably percentages regarding how many records were ignored and for what reasons. |
 
-## Exonic translation regions
+### Exonic translation regions
 
 Contains metrics about the which exonic translation regions a record overlaps with. Namely, a record can overlap with an untranslated region (either 5' or 3' end) or a coding sequence.
 
-## Gene regions
+### Gene regions
 
 Contains the counts for exonic, intronic, and intergenic records. Note, as the description above outlines, records are currently classified as one and only one category for this metric.
 
@@ -34,10 +38,10 @@ Contains the counts for exonic, intronic, and intergenic records. Note, as the d
 * If the record falls within a gene but outside an exon, it's classified as _intronic_.
 * If the record falls outside a gene, it's classified as _intergenic_. 
 
-## Records
+### Records
 
 Contains metrics regarding how many records were processed, how many records were ignored, and for what reason were records ignored.
 
-## Summary
+### Summary
 
 Contains summary statistics about which records were ignored and why.
