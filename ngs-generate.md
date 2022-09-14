@@ -1,0 +1,1 @@
+The `ngs generate` subcommand serves as a tool to generate NGS files.
