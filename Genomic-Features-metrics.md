@@ -1,0 +1,32 @@
+The **Genomics Features metrics** facet reports statistics regarding genomic features contained within a GFF file (e.g. [GENCODE GFF](https://www.gencodegenes.org/)). Currently, only counting records within the gene regions (intronic, exonic, intergenic) and exonic translation regions (five prime UTR, three prime UTF, coding sequence) is supported. 
+
+First, a interval lookup data structure is built using [`rust_lapper`](https://docs.rs/rust-lapper/latest/rust_lapper/) to store all of the genomic features from the GFF. Next, each record is processed as follows:
+
+* If the record is unmapped, the record is ignored.
+* The cigar string is used to calculate the length of the record. 
+* The start and end genomic coordinates of the record are then used to find all features which intersect with the record.
+  * For records that fall within a 5' UTR, 3' UTR, or CDS, the appropriate counters are incremented. Note that a record may span more than one of these categories, but it will only increment each category by one at most.
+  * The intronic, exonic, and intergenic counters are incremented appropriately for the record. Here, records are classified as one and only one category:
+    * If the record falls within a gene and within an exon, it's classified as _exonic_.
+    * If the record falls within a gene but outside an exon, it's classified as _intronic_.
+    * If the record falls outside a gene, it's classified as _intergenic_. 
+
+The report is delivered at `<output_prefix>.features.json` as a JSON file with the following top-level keys.
+
+| Key | Description |
+|-----|-------------|
+| `exonic_translation_regions` | Contains metrics about the which exonic translation regions a record overlaps with. |
+| `gene_regions` | Contains metrics related to simple record counting for this facet. Includes details on how many records were processed versus how many were ignored (typically due to the insert size being out of range of the histogram). |
+| `summary` | Contains summary statistics regarding this QC facet, most notably percentages regarding how many template lengths were unknown and how many fell outside of the range of the histogram. |
+
+## Exonic translation regions
+
+Contains metrics about the which exonic translation regions a record overlaps with. Namely, a record can overlap with an untranslated region (either 5' or 3' end) or a coding sequence.
+
+## Gene regions
+
+Contains the counts for exonic, intronic, and intergenic records. Note, as the description above outlines, records are currently classified as one and only one category for this metric.
+
+* If the record falls within a gene and within an exon, it's classified as _exonic_.
+* If the record falls within a gene but outside an exon, it's classified as _intronic_.
+* If the record falls outside a gene, it's classified as _intergenic_. 
