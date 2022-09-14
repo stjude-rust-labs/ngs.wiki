@@ -19,7 +19,8 @@ The report is delivered at `<output_prefix>.features.json` as a JSON file with t
 |-----|-------------|
 | `exonic_translation_regions` | Contains metrics about the which exonic translation regions a record overlaps with. |
 | `gene_regions` | Contains metrics related to simple record counting for this facet. Includes details on how many records were processed versus how many were ignored (typically due to the insert size being out of range of the histogram). |
-| `summary` | Contains summary statistics regarding this QC facet, most notably percentages regarding how many template lengths were unknown and how many fell outside of the range of the histogram. |
+| `records` | Contains statistics regarding how many records were processed, how many records were ignored, and for what reasons. |
+| `summary` | Contains summary statistics regarding this QC facet, most notably percentages regarding how many records were ignored and for what reasons. |
 
 ## Exonic translation regions
 
@@ -32,3 +33,11 @@ Contains the counts for exonic, intronic, and intergenic records. Note, as the d
 * If the record falls within a gene and within an exon, it's classified as _exonic_.
 * If the record falls within a gene but outside an exon, it's classified as _intronic_.
 * If the record falls outside a gene, it's classified as _intergenic_. 
+
+## Records
+
+Contains metrics regarding how many records were processed, how many records were ignored, and for what reason were records ignored.
+
+## Summary
+
+Contains summary statistics about which records were ignored and why.
