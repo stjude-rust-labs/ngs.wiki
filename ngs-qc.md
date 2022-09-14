@@ -1,0 +1,1 @@
+The `ngs qc` subcommand provides tools for checking the quality of next-generation sequencing files.
