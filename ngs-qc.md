@@ -13,4 +13,4 @@ The following quality check facets are currently supported.
 | General Metrics | Light | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/General-metrics) |
 | Template Length Metrics | Light | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Template-Length-metrics) |
 | GC Content Metrics | Light | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/GC-Content-metrics) |
-| Genomic Features Metrics | Moderate | |
+| Genomic Features Metrics | Moderate | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Genomic-Features-metrics) |
