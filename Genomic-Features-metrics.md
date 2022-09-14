@@ -1,5 +1,7 @@
 The **Genomics Features metrics** facet reports statistics regarding genomic features contained within a GFF file (e.g. [GENCODE GFF](https://www.gencodegenes.org/)). Currently, only counting records within the gene regions (intronic, exonic, intergenic) and exonic translation regions (five prime UTR, three prime UTF, coding sequence) is supported. 
 
+**IMPORTANT: to enable this facet, you must provide the `-f`/`--feature-gff` flag!** The facet is automatically enabled when this flag is provided.
+
 First, a interval lookup data structure is built using [`rust_lapper`](https://docs.rs/rust-lapper/latest/rust_lapper/) to store all of the genomic features from the GFF. Next, each record is processed as follows:
 
 * If the record is unmapped, the record is ignored.
