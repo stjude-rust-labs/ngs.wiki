@@ -14,7 +14,7 @@ Record metrics comprise multiple general counting metrics regarding records. Man
 * **Duplicate.** The total number of _duplicate_ records within the file.
 * **Designation.** The total number of _primary_, _secondary_, and _supplementary_ records in the file respectively.
 
-## Summary metrics
+## Summary
 
 Summary metrics are generally percentages that are of interest to users. The current set of summary metrics collected include:
 
