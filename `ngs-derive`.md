@@ -1,0 +1,1 @@
+`ngs derive` is the predecessor to the [`ngsderive`](https://github.com/stjudecloud/ngsderive) command line tool.
