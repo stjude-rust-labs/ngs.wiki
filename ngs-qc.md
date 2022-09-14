@@ -1,6 +1,6 @@
 The `ngs qc` subcommand provides tools for checking the quality of next-generation sequencing files. This subcommand is compromised of multiple **quality check facets** which are configurable for the level of QC you wish to generate. Each quality check facet has a dedicated page within the wiki to explore.
 
-Each facet has an associated **computational load**. In this context, a computational load is a mostly-subjective determination regarding how much time a facet adds to the overall run (some facets greatly increase the runtime while others do not). In under normal operating conditions,
+Each facet has an associated **computational load**. In this context, a computational load is a mostly-subjective determination regarding how much time a facet adds to the overall run (some facets greatly increase the runtime while others do not). In under normal operating conditions. We provide this classification so one can easily determine which QC facets are feasible to run on their infrastructure.
 
 * _Light_ computational loads increase the runtime by less than 1 second per million reads.
 * _Moderate_ computational loads increase the runtime by between 1 and 5 seconds per million reads.
