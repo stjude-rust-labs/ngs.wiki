@@ -5,7 +5,7 @@ The report is delivered at `<output_prefix>.template_length.json` as a JSON file
 | Key | Description |
 |-----|-------------|
 | `histogram` | Contains a histogram with capacity [0, 1024] that represents how many records have a given template length within that range. |
-| `records` | Contains metrics regarding simple record counting for this facet. Includes details on how many records were processed versus how many were ignored (typically due to the insert size being out of range of the histogram). |
+| `records` | Contains metrics related to simple record counting for this facet. Includes details on how many records were processed versus how many were ignored (typically due to the insert size being out of range of the histogram). |
 | `summary` | Contains summary statistics regarding this QC facet, most notably percentages regarding how many template lengths were unknown and how many fell outside of the range of the histogram. |
 
 ## Histogram
