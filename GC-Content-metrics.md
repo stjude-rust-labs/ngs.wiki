@@ -27,4 +27,8 @@ The nucleobases field counts up G/C, A/T, and _other_ nucleobases contained with
 
 ## Summary
 
-Contains summary statistics, most notably the mean GC content for the file.
+Contains summary statistics for the file:
+
+* `gc_content_pct`. Mean GC content for the file.
+* `ignored_flags_pct`. Percentage of records that were ignored because of bad flags.
+* `ignored_too_short_pct`. Percentage of records that were ignored because the length was too short.
