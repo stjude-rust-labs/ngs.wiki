@@ -27,7 +27,7 @@ Reference genome sequence providers are specified on the command line as a caref
 
 ### Tips
 
-- Make sure you set a sensible combination of read length + mean/std deviation for inner distance, or else you will run into issues where the fragment being generated is too short to support the read length. Inner distances are clamped at `mean +/- (3 * std)`, so you can make sure that you will never run into this case by ensuring `read length >= (mean + 3 * std)`.
+- Make sure you set a sensible combination of read length + mean/std deviation for inner distance, or else you will run into issues where the fragment being generated is too short to support the read length. Inner distances are clamped at `mean +/- (3 * std)`, so you can make sure that you will never run into this case by ensuring `read length >= (-mean + 3 * std)`.
 
 ### Limitations
 
