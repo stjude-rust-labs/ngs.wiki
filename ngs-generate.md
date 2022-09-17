@@ -25,3 +25,10 @@ Reference genome sequence providers are specified on the command line as a caref
 * `150` — **Read Length.** Represents the read length to be generated for this reference genome sequence provider.
 * `50` — **Relative Weight.** This field is used in conjunction with the relative weights specified for other reference genome sequence providers to determine how often reads will be pulled from this reference genome sequence provider. For instance, if you have two reference genome sequence providers—one which has a relative weight of 90 and another which has a relative weight of 10—then the first will be pulled from 90% of the time and the second will be pulled from 10% of the time. Note that these are not required to sum to 100, as the sum of all relative weights provided is used as the denominator.
 
+### Tips
+
+- Make sure you set a sensible combination of read length + mean/std deviation for inner distance, or else you will run into issues where the fragment being generated is too short to support the read length. Inner distances are clamped at `mean +/- (3 * std)`, so you can make sure that you will never run into this case by ensuring `read length >= (mean + 3 * std)`.
+
+### Limitations
+
+- Inner distances pulled from the specified normal distribution are clamped at `mean - (3 * std)` and `mean + (3 * std)`. This is to improve predictability in the tool when generating fragment lengths. Without this clamping, rare but extreme values pulled from the inner distance distribution would routinely generate fragments too short to support the specified read length. Now, you can simply ensure that this won't happen by following the respective tip on this topic above.
