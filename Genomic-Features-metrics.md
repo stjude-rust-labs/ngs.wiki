@@ -5,7 +5,7 @@ The **Genomics Features metrics** facet reports statistics regarding genomic fea
 cat results.json | jq .features
 ```
 
-**IMPORTANT: to enable this facet, you must provide the `-f`/`--feature-gff` flag!** The facet is automatically enabled when this flag is provided.
+**IMPORTANT: to enable this facet, you must provide the `-f`/`--feature-gff` flag!** The facet is automatically enabled when this flag is provided. Otherwise, it is disabled and the value for `features` in `result.json` will be `null`.
 
 ## Overview
 
