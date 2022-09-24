@@ -1,1 +1,0 @@
-All guides related to developing `ngs` are indexed under this page. Please read carefully before doing any development!
