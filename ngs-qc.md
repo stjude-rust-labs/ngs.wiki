@@ -3,9 +3,10 @@ The `ngs qc` subcommand provides tools for checking the quality of next-generati
 | Facet | Computational Load | Link |
 |-------|--------------------|------|
 | General Metrics | Light | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/General-metrics) |
-| Template Length Metrics | Light | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Template-Length-metrics) |
+| Edit Metrics | Heavy | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Edit-metrics) |
 | GC Content Metrics | Light | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/GC-Content-metrics) |
 | Genomic Features Metrics | Moderate | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Genomic-Features-metrics) |
+| Template Length Metrics | Light | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Template-Length-metrics) |
 
 ### Computational load
 
