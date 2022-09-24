@@ -39,8 +39,8 @@ Contains metrics about the which exonic translation regions a record overlaps wi
 
 Contains the counts for exonic, intronic, and intergenic records. Note, as the description above outlines, records are currently classified as one and only one category for this metric.
 
-* If the record falls within a gene and within an exon, it's classified as _exonic_.
-* If the record falls within a gene but outside an exon, it's classified as _intronic_.
+* If any part of the record falls within a gene and within an exon, it's classified as _exonic_.
+* If any part of the record falls within a gene but outside an exon, it's classified as _intronic_.
 * If the record falls outside a gene, it's classified as _intergenic_. 
 
 ### Records
