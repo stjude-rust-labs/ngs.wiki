@@ -64,9 +64,18 @@ Past this point, only records that are designated as primary, marked as segmente
 
 * **Mate mapped with reference sequence mismatch (high-quality) (`mate_reference_sequence_id_mismatch_hq`).** The number of records that are designated as primary, marked as segmented (`0x01`), marked as mapped (`!0x04`), marked as mate is mapped (`!0x08`), but the sequence id that the mate is matched to is different that the record being examined **and** the mapping quality of the current record is greater than 5.
 
+### Cigar
+
+Cigar metrics are generally pileups of Cigar operations for every record in the file.
+
+* **Read one cigar ops (`read_one_cigar_ops`).** Pileup of the Cigar operations for all read ones.
+* **Read two cigar ops (`read_two_cigar_ops`).** Pileup of the Cigar operations for all read twos.
+
 ### Summary
 
 Summary metrics are generally percentages that are of interest to users. The current set of summary metrics collected include:
 
-* **Duplication percentage.** The percentage of records that are marked as _duplicate_ in the file.
-* **Unmapped percentage.** The percentage of records that are marked as _unmapped_ in the file. This also allows one to trivially calculate the mapped percentage.
+* **Duplication percentage (`duplication_pct`).** The percentage of records that are marked as duplicate (`0x400`) in the file.
+* **Unmapped percentage (`unmapped_pct`).** The percentage of records that are marked as unmapped (`0x04`) in the file. This also allows one to trivially calculate the mapped percentage.
+* **Mate reference sequence mistmatch percentage (`mate_reference_sequence_id_mismatch_pct`).** The number of records counted as "Mate mapped with reference sequence mismatch" divided by the total number of records in the file as a percentage.
+* **Mate reference sequence mistmatch percentage (high-quality) (`mate_reference_sequence_id_mismatch_hq_pct`).** The number of records counted as "Mate mapped with reference sequence mismatch (high-quality)" divided by the total number of records in the file as a percentage.
