@@ -17,6 +17,8 @@ This facet has the following top-level keys,
 
 This section of the general metrics comprises multiple general counting metrics regarding records. Many of these counts are simply cycling through the reads and counting up reads with particular flags. This is similar to the functionality you would get with a `samtools flagstat` command.
 
+#### Unconstrained metrics
+
 The current set of record metrics collected include:
 
 * **Total (`total`).** The total number of records within the file.
