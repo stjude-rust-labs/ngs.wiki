@@ -6,3 +6,5 @@
     * [GC content](https://github.com/stjude-rust-labs/ngs/wiki/GC-Content-metrics)
     * [Genomic features](https://github.com/stjude-rust-labs/ngs/wiki/Genomic-Features-metrics)
     * [Template length](https://github.com/stjude-rust-labs/ngs/wiki/Template-Length-metrics)
+* **Development**
+  * Common arguments
