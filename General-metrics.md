@@ -11,6 +11,7 @@ This facet has the following top-level keys,
 | Key       | Description |
 |-----------|-------------|
 | `records` | Metrics regarding record counts, including total number of records, unmapped records, duplicate records, the designation of records (primary, secondary, supplementary), how many paired records exist, how many read one and read two records exist, how many records are properly paired, how many singleton records exist, how many record's mate is mapped to a different sequence (both unfiltered and high-quality). |
+| `cigar` | Metrics regarding the pileups of Cigar counts for both read ones and read twos. |
 | `summary` | Contains summary metrics for this facet, including duplication record percentage, the unmapped record percentage, and the percentage of records whose mate is mapped to another sequence (both unfiltered and high-quality). |
 
 ### Records
