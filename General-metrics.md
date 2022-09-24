@@ -24,7 +24,7 @@ The current set of record metrics collected include:
 * **Duplicate (`duplicate`).** The number of records marked as duplicate (`0x400`) within the file.
 * **Designation (`designation`).** The number of _primary_, _secondary_, and _supplementary_ records in the file respectively.
   * If a read is marked as secondary (`0x100`), then the read is counted as secondary.
-  * If a read is marked as supplementary (`0x800`), then the read is counted as supplementary.
+  * Else, if a read is marked as supplementary (`0x800`), then the read is counted as supplementary.
   * Else, the read is counted as primary.
 
 #### Primary-only metrics
@@ -36,12 +36,33 @@ Past this point, only records designated as primary are counted towards the foll
 
 #### Primary and segmented-only metrics
 
-Past this point, only records that are designated as primary **and** as segmented (`0x01`) are counted towards the following metrics.
+Past this point, only records that are designated as primary and marked as segmented (`0x01`) are counted towards the following metrics.
 
-* **Paired (`paired`).** The number of records that are marked as being within a pair ("segmented").
-* **Read 1 (`read_1`).** The number of records that are marked as being the first record within a segment.
-* **Read 2 (`read_2`).** The number of records that are marked as being the last record within a segment.
-* **Proper pair (`proper_pair`).** The number of records that are marked as being mapped (`!0x4`) and properly aligned (`0x2`).
+* **Paired (`paired`).** The number of records that are designated as primary and marked as segmented (`0x01`).
+* **Read 1 (`read_1`).** The number of records that are designated as primary, marked as segmented (`0x01`), and marked as being the first record within a segment (`0x40`).
+* **Read 2 (`read_2`).** The number of records that are designated as primary, marked as segmented (`0x01`), and marked as being the last record within a segment (`0x80`).
+
+#### Primary, segmented, and mapped-only metrics
+
+Past this point, only records that are designated as primary, marked as segmented (`0x01`), and marked as mapped (`!0x04`) are counted towards the following metrics.
+
+* **Proper pair (`proper_pair`).** The number of records that are designated as primary, marked as segmented (`0x01`), marked as mapped (`!0x04`), and properly aligned (`0x2`).
+* **Singleton (`singleton`).** The number of records that are designated as primary, marked as segmented (`0x01`), marked as mapped (`!0x04`), and marked as mate is unmapped (`0x08`).
+
+#### Primary, segmented, mapped, and mate is mapped-only metrics
+
+Past this point, only records that are designated as primary, marked as segmented (`0x01`), marked as mapped (`!0x04`), and the mate is marked as mapped (`0x08`) are counted towards the following metrics.
+
+* **Mate mapped (`mate_mapped`).** The number of records that are designated as primary, marked as segmented (`0x01`), marked as mapped (`!0x04`), and marked as mate is mapped (`!0x08`).
+
+#### Primary, segmented, mapped, mate is mapped, and mate is mapped to a different sequence-only metrics
+
+Past this point, only records that are designated as primary, marked as segmented (`0x01`), marked as mapped (`!0x04`), the mate is marked as mapped (`0x08`), and the mate is mapped to a different sequence are counted towards the following metrics.
+
+* **Mate mapped with reference sequence mismatch (`mate_reference_sequence_id_mismatch`).** The number of records that are designated as primary, marked as segmented (`0x01`), marked as mapped (`!0x04`), marked as mate is mapped (`!0x08`), but the sequence id that the mate is matched to is different that the record being examined.
+
+
+* **Mate mapped with reference sequence mismatch (high-quality) (`mate_reference_sequence_id_mismatch_hq`).** The number of records that are designated as primary, marked as segmented (`0x01`), marked as mapped (`!0x04`), marked as mate is mapped (`!0x08`), but the sequence id that the mate is matched to is different that the record being examined **and** the mapping quality of the current record is greater than 5.
 
 ### Summary
 
