@@ -1,10 +1,15 @@
-The **Genomics Features metrics** facet reports statistics regarding genomic features contained within a GFF file (e.g. [GENCODE GFF](https://www.gencodegenes.org/)). Currently, only counting records within the gene regions (intronic, exonic, intergenic) and exonic translation regions (five prime UTR, three prime UTF, coding sequence) is supported. 
+
+The **Genomics Features metrics** facet reports statistics regarding genomic features contained within a GFF file (e.g. [GENCODE GFF](https://www.gencodegenes.org/)). Currently, only counting records within the gene regions (intronic, exonic, intergenic) and exonic translation regions (five prime UTR, three prime UTF, coding sequence) is supported. The report is delivered at under the `features` key within the `results.json` file. You can easily examine the output of the general facet by using `jq`:
+
+```bash
+cat results.json | jq .features
+```
 
 **IMPORTANT: to enable this facet, you must provide the `-f`/`--feature-gff` flag!** The facet is automatically enabled when this flag is provided.
 
-First, a interval lookup data structure is built using [`rust_lapper`](https://docs.rs/rust-lapper/latest/rust_lapper/) to store all of the genomic features from the GFF. Next, each record is processed as follows:
-
 ## Overview
+
+First, a interval lookup data structure is built using [`rust_lapper`](https://docs.rs/rust-lapper/latest/rust_lapper/) to store all of the genomic features from the GFF. Next, each record is processed as follows:
 
 * If the record is unmapped, the record is ignored.
 * The cigar string is used to calculate the length of the record. 
@@ -17,14 +22,14 @@ First, a interval lookup data structure is built using [`rust_lapper`](https://d
 
 ## Outputs
 
-The report is delivered at `<output_prefix>.features.json` as a JSON file with the following top-level keys.
+This facet has the following top-level keys,
 
-| Key | Description |
-|-----|-------------|
+| Key                          | Description |
+|------------------------------|-------------|
 | `exonic_translation_regions` | Contains metrics about the which exonic translation regions a record overlaps with. |
-| `gene_regions` | Contains metrics related to simple record counting for this facet. Includes details on how many records were processed versus how many were ignored (typically due to the insert size being out of range of the histogram). |
-| `records` | Contains statistics regarding how many records were processed, how many records were ignored, and for what reasons. |
-| `summary` | Contains summary statistics regarding this QC facet, most notably percentages regarding how many records were ignored and for what reasons. |
+| `gene_regions`               | Contains metrics related to simple record counting for this facet. Includes details on how many records were processed versus how many were ignored (typically due to the insert size being out of range of the histogram). |
+| `records`                    | Contains statistics regarding how many records were processed, how many records were ignored, and for what reasons. |
+| `summary`                    | Contains summary statistics regarding this QC facet, most notably percentages regarding how many records were ignored and for what reasons. |
 
 ### Exonic translation regions
 
