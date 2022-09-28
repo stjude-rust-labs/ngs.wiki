@@ -10,7 +10,7 @@ A histogram that supports the range [0, 1024] is instantiated with a counter per
 
 ## Output
 
-The report is delivered at `<output_prefix>.template_length.json` as a JSON file with the following top-level keys.
+This facet has the following top-level keys,
 
 | Key | Description |
 |-----|-------------|
