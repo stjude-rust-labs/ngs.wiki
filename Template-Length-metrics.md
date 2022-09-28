@@ -1,8 +1,12 @@
-The **Template Length metrics** facet reports statistics regarding the template lengths contained within the file. 
+The **Template Length metrics** facet reports statistics regarding the template lengths contained within the file. The report is delivered at under the `template_length` key within the `results.json` file. You can easily examine the output of the general facet by using `jq`:
+
+```bash
+cat results.json | jq .template_length
+```
 
 ## Overview
 
-The general idea is this—a histogram of that supports the range [0, 1024] is instantiated with a counter per bin (initialized to zero). For every record in the file, the facet examines the template length field of the record. If the template length falls within the range of the histogram, the counter for that bin is incremented and the processed record count field is increased by one. If the template length falls _outside_ the range of the histogram, no bins in the histogram are incremented and the ignored record count field is increased by one. 
+A histogram that supports the range [0, 1024] is instantiated with a counter per bin (initialized to zero). For every record in the file, the facet examines the template length field of the record. If the template length falls within the range of the histogram, the counter for that bin is incremented and the processed record count field is increased by one. If the template length falls _outside_ the range of the histogram, no bins in the histogram are incremented and the ignored record count field is increased by one. 
 
 ## Output
 
