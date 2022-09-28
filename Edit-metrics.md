@@ -4,7 +4,7 @@ The **Edit Metrics** facet reports statistics regarding edits to the reference s
 cat results.json | jq .edits
 ```
 
-## Description
+## Overview
 
 This facet tracks the number of edits between read ones and read twos. An edit is defined as an alignment match (designated as `M` in the CIGAR string) where the nucleobases between the reference and the record do not match.
 
