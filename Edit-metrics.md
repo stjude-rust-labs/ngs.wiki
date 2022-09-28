@@ -22,6 +22,6 @@ This facet has the following top-level keys,
 
 This histogram contains the number of records which contain _n_ edits, where _n_ is the bin number of the histogram. For example, if bin `2` has a value of `100000`, then there are 100,000 records which had an edit count of 2.
 
-###
+### Summary
 
 Contains summary metrics for this facet, including the mean number of edits for both read ones and read twos.
