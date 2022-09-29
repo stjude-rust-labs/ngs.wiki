@@ -4,6 +4,6 @@ Welcome to the ngs wiki! Here, you'll find information regarding the capabilitie
 
 | Subcommand | Description | Link |
 |------------|-------------|------|
-| `ngs derive` | Forensic analysis tool useful in backwards computing information from next-generation sequencing data. | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/ngs-derive) |
+| `ngs derive` | Forensic analysis tool useful for backwards computing information from next-generation sequencing data. | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/ngs-derive) |
 | `ngs generate` | Generate next-generation sequencing files for testing or similar purposes. | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/ngs-generate) |
 | `ngs qc` | Provides tools for checking the quality of next-generation sequencing files. | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/ngs-qc) |
