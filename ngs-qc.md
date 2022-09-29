@@ -18,6 +18,8 @@ Every facet within the `qc` subcommand is either a record-based or sequence-base
 * The computation depends on records for only the same sequence or is faster if we can _assume_ which record the sequence is from without checking it for every record. Note that `ngs qc` does not assume input files are coordinate sorted, so we must otherwise parse the matching sequence for every record (which can be time consuming). In a sequence-based facet, records are queried by sequence before being passed into the facet, so the assumption of which sequence the record falls into is safe. 
 * The memory footprint for computing the statistics in a genome-wide fashion would be too great for our tool to run on readily-available hardware (as is defined in our guiding principles). 
 
+In general, facets should be designed as Record-based unless they are required to be Sequence-based for one of the reasons above.
+
 ### Computational load
 
 Each facet has an associated **computational load**. In this context, a computational load is a mostly-subjective determination regarding how much time a facet adds to the overall run (some facets greatly increase the runtime while others do not). In under normal operating conditions. We provide this classification so one can easily determine which QC facets are feasible to run on their infrastructure.
