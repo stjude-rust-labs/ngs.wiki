@@ -1,12 +1,14 @@
 The `ngs qc` subcommand provides tools for checking the quality of next-generation sequencing files. This subcommand is compromised of multiple **quality check facets** which are configurable for the level of QC you wish to generate. Each quality check facet has a dedicated page within the wiki to explore.
 
-| Facet | Computational Load | Link |
-|-------|--------------------|------|
-| General Metrics | Light | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/General-metrics) |
-| Edit Metrics | Heavy | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Edit-metrics) |
-| GC Content Metrics | Light | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/GC-Content-metrics) |
-| Genomic Features Metrics | Moderate | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Genomic-Features-metrics) |
-| Template Length Metrics | Light | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Template-Length-metrics) |
+| Facet | Computational Load | Facet Type | Link |
+|-------|--------------------|:----------:|------|
+| General Metrics | Light | Record-based | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/General-metrics) |
+| GC Content Metrics | Light | Record-based | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/GC-Content-metrics) |
+| Genomic Features Metrics | Moderate | Record-based | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Genomic-Features-metrics) |
+| Quality Score Metrics | Moderate | Record-based | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Quality-Score-metrics) |
+| Template Length Metrics | Light | Record-based | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Template-Length-metrics) |
+| Coverage Metrics | Moderate | Sequence-based | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Coverage-metrics) |
+| Edit Metrics | Heavy | Sequence-based | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Edit-metrics) |
 
 ### Computational load
 
