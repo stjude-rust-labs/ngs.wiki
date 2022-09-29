@@ -2,10 +2,14 @@
   * [`ngs derive`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-derive)
   * [`ngs generate`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-generate)
   * [`ngs qc`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-qc)
-    * [General metrics](https://github.com/stjude-rust-labs/ngs/wiki/General-metrics)
-    * [Edit metrics](https://github.com/stjude-rust-labs/ngs/wiki/Edit-metrics)
-    * [GC content metrics](https://github.com/stjude-rust-labs/ngs/wiki/GC-Content-metrics)
-    * [Genomic features metrics](https://github.com/stjude-rust-labs/ngs/wiki/Genomic-Features-metrics)
-    * [Template length metrics](https://github.com/stjude-rust-labs/ngs/wiki/Template-Length-metrics)
+    * Record-based Facets
+      * [General metrics](https://github.com/stjude-rust-labs/ngs/wiki/General-metrics)
+      * [GC content metrics](https://github.com/stjude-rust-labs/ngs/wiki/GC-Content-metrics)
+      * [Genomic features metrics](https://github.com/stjude-rust-labs/ngs/wiki/Genomic-Features-metrics)
+      * [Quality score metrics](https://github.com/stjude-rust-labs/ngs/wiki/Quality-Score-metrics)
+      * [Template length metrics](https://github.com/stjude-rust-labs/ngs/wiki/Template-Length-metrics)
+    * Sequence-based Facets
+      * [Coverage metrics](https://github.com/stjude-rust-labs/ngs/wiki/Coverage-metrics)
+      * [Edit metrics](https://github.com/stjude-rust-labs/ngs/wiki/Edit-metrics)
 * **Development**
   * [Common arguments](https://github.com/stjude-rust-labs/ngs/wiki/Common-Arguments)
