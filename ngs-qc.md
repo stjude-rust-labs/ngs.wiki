@@ -4,9 +4,9 @@ The `ngs qc` subcommand provides tools for checking the quality of next-generati
 |-------|--------------------|:----------:|------|
 | General Metrics | Light | Record-based | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/General-metrics) |
 | GC Content Metrics | Light | Record-based | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/GC-Content-metrics) |
+| Template Length Metrics | Light | Record-based | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Template-Length-metrics) |
 | Genomic Features Metrics | Moderate | Record-based | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Genomic-Features-metrics) |
 | Quality Score Metrics | Moderate | Record-based | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Quality-Score-metrics) |
-| Template Length Metrics | Light | Record-based | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Template-Length-metrics) |
 | Coverage Metrics | Moderate | Sequence-based | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Coverage-metrics) |
 | Edit Metrics | Heavy | Sequence-based | [Click here](https://github.com/stjude-rust-labs/ngs/wiki/Edit-metrics) |
 
