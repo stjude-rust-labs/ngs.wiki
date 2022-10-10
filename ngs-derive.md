@@ -1,6 +1,6 @@
 `ngs derive` is the predecessor to the [`ngsderive`](https://github.com/stjudecloud/ngsderive) command line tool. The goal of this subcommand is to provide a forensic analysis tool useful in backwards computing information from next-generation sequencing data. The following forensic analysis tools are supported or will be supported in the future:
 
-| Forensic Analysis Tool   | Description | Supported |
+| Forensic Analysis Tool   | Description | Implemented |
 |:-------------------------|-------------|:---------:|
 | `ngs derive instrument ` | Infer which Illumina instrument was used to generate the data by matching against known instrument and flowcell naming patterns. Each guess comes with a confidence score. | ✅ |
 | `ngs derive strandedness` | Infer from the data whether RNA-Seq data was generated using a Stranded-Forward, Stranded-Reverse, or Unstranded protocol. | ❌ |
