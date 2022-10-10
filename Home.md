@@ -1,6 +1,6 @@
 Welcome to the ngs wiki! Here, you'll find information regarding the capabilities and limitations of the `ngs` command line tool. With any questions, please [participate in the discussions](https://github.com/stjude-rust-labs/ngs/discussions) or [file an issue](https://github.com/stjude-rust-labs/ngs/issues).
 
-## Subcommands
+## Supported functionality
 
 The following subcommands are supported by the tool. You can find a dedicated page to each subcommand in the right navigation bar.
 
