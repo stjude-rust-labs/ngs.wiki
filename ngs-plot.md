@@ -7,7 +7,7 @@ The `ngs plot` utility is an experimental subcommand that facilitates the creati
 The following sample level graphs are generated when one calls `ngs plot sample`:
 
 | Graph name | Description |
-|:----------:|:------------|
+|:-----------|:------------|
 | GC Content Distribution | A graph showing the detected distribution of GC content for records contained within the file for one sample. |
 | Quality Scores Distribution | A visualization showing the the first, second (median), and third quartiles of quality scores by position in the record |
 
@@ -16,6 +16,6 @@ The following sample level graphs are generated when one calls `ngs plot sample`
 The following sample level graphs are generated when one calls `ngs plot cohort`:
 
 | Graph name | Description |
-|:----------:|:------------|
+|:-----------|:------------|
 | GC Content Distribution | A graph showing the detected distribution of GC content for records contained within all specified files. |
 
