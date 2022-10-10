@@ -2,6 +2,7 @@
   * [`ngs derive`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-derive)
   * [`ngs generate`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-generate)
   * [`ngs index`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-index)
+  * [`ngs plot`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-plot)
   * [`ngs qc`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-qc)
     * Record-based Facets
       * [General metrics](https://github.com/stjude-rust-labs/ngs/wiki/General-metrics)
