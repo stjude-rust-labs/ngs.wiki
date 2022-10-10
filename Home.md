@@ -5,6 +5,8 @@ Welcome to the ngs wiki! Here, you'll find information regarding the capabilitie
 The following subcommands are supported by the tool. You can find a dedicated page to each subcommand in the right navigation bar.
 
 ```
+Command line tool for processing next-generation sequencing data.
+
 Usage: ngs [OPTIONS] <COMMAND>
 
 Commands:
