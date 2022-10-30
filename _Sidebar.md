@@ -14,5 +14,6 @@
     * Sequence-based Facets
       * [Coverage metrics](https://github.com/stjude-rust-labs/ngs/wiki/Coverage-metrics)
       * [Edit metrics](https://github.com/stjude-rust-labs/ngs/wiki/Edit-metrics)
+  * [`ngs view`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-view)
 * **Development**
   * [Common arguments](https://github.com/stjude-rust-labs/ngs/wiki/Common-Arguments)
