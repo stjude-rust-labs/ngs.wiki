@@ -1,4 +1,5 @@
 * **Subcommands**
+  * [`ngs convert`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-convert)
   * [`ngs derive`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-derive)
   * [`ngs generate`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-generate)
   * [`ngs index`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-index)
