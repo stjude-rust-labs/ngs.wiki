@@ -1,5 +1,5 @@
 * **Subcommands**
-  * [`ngs convert`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-convert)
+  * [`ngs convert`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-convert) (Unreleased)
   * [`ngs derive`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-derive)
   * [`ngs generate`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-generate)
   * [`ngs index`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-index)
@@ -15,6 +15,6 @@
     * Sequence-based Facets
       * [Coverage metrics](https://github.com/stjude-rust-labs/ngs/wiki/Coverage-metrics)
       * [Edit metrics](https://github.com/stjude-rust-labs/ngs/wiki/Edit-metrics)
-  * [`ngs view`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-view)
+  * [`ngs view`](https://github.com/stjude-rust-labs/ngs/wiki/ngs-view) (Unreleased)
 * **Development**
   * [Common arguments](https://github.com/stjude-rust-labs/ngs/wiki/Common-Arguments)
