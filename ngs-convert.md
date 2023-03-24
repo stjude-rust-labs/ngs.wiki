@@ -8,15 +8,15 @@ Conversions between the following file formats are supported or are scheduled to
 
 | From | To | Supported | (_Predicted_) Version Support Included |
 |:-----|:---|:---------:|:-------------------------------------|
-| SAM | BAM | ✅ | _Waiting for 0.4.0_ |
-| BAM | SAM | ✅ | _Waiting for 0.4.0_ |
-| SAM | CRAM | ❌ | _Waiting on `cram::AsyncWriter` from noodles ([tracking issue](https://github.com/zaeleus/noodles/issues/123))_ |
-| CRAM | SAM | ✅ | _Waiting for 0.4.0_ |
-| BAM | CRAM | ✅ | _Waiting for 0.4.0_ |
-| CRAM | BAM | ✅ | _Waiting for 0.4.0_ |
+| SAM | BAM | ✅ | Released in v0.4.0 |
+| BAM | SAM | ✅ | Released in v0.4.0 |
+| SAM | CRAM | ✅ | Released in v0.4.0 |
+| CRAM | SAM | ✅ | Released in v0.4.0 |
+| BAM | CRAM | ✅ | Released in v0.4.0 |
+| CRAM | BAM | ✅ | Released in v0.4.0 |
 
 ## GFF/GTF conversions
 
 | From | To | Supported | (Predicted) Version Support Included |
 |:-----|:---|:---------:|:-------------------------------------|
-| GFF | Block-gzipped GFF | ✅ | _Waiting on 0.4.0_ |
+| GFF | Block-gzipped GFF | ✅ | Released in v0.4.0 |
