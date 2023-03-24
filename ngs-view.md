@@ -6,9 +6,9 @@ The following file formats are supported or are scheduled to be supported in the
 
 | File Format | Supported | (Predicted) Version Support Included |
 |:------------|:---------:|:------------------------------|
-| SAM | ❌ | _Scheduled for 0.4.0_ ([issue](https://github.com/stjude-rust-labs/ngs/issues/14)) |
-| BAM | ✅ | _Waiting for 0.4.0_ |
-| CRAM | ✅ | _Waiting for 0.4.0_ |
+| SAM | ✅ | Released in v0.4.0 |
+| BAM | ✅ | Released in v0.4.0 |
+| CRAM | ✅ | Released in v0.4.0 |
 | GFF | ❌ | _Scheduled for 0.5.0_ ([issue](https://github.com/stjude-rust-labs/ngs/issues/12)) |
 | GTF | ❌ | _Scheduled for 0.5.0_ ([issue](https://github.com/stjude-rust-labs/ngs/issues/13)) |
 
