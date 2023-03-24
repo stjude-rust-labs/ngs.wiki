@@ -12,7 +12,7 @@ Conversions between the following file formats are supported or are scheduled to
 | BAM | SAM | ✅ | _Waiting for 0.4.0_ |
 | SAM | CRAM | ❌ | _Waiting on `cram::AsyncWriter` from noodles ([tracking issue](https://github.com/zaeleus/noodles/issues/123))_ |
 | CRAM | SAM | ✅ | _Waiting for 0.4.0_ |
-| BAM | CRAM | ❌ | _Waiting on `cram::AsyncWriter` from noodles ([tracking issue](https://github.com/zaeleus/noodles/issues/123))_ |
+| BAM | CRAM | ✅ | _Waiting for 0.4.0_ |
 | CRAM | BAM | ✅ | _Waiting for 0.4.0_ |
 
 ## GFF/GTF conversions
